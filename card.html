@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event ID Card &amp; Huge QR Code | Folarin Favour Olaoluwapo</title>
+    <meta
+      name="description"
+      content="Printable networking ID card and huge QR code for Folarin Favour Olaoluwapo — Cloud Engineer (AWS, DevOps, FinOps)."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <style>
+      .card-studio {
+        padding: 28px 0 60px;
+      }
+
+      .controls-panel {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 20px;
+        margin-bottom: 24px;
+        box-shadow: var(--shadow-sm);
+      }
+
+      .controls-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+        gap: 12px;
+        align-items: end;
+      }
+
+      .field {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .field label {
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: var(--text-muted);
+      }
+
+      .field input,
+      .field select {
+        width: 100%;
+        padding: 9px 11px;
+        border-radius: var(--radius-sm);
+        border: 1px solid var(--border-strong);
+        background: var(--bg);
+        color: var(--text);
+        font-family: var(--font-sans);
+        font-size: 0.88rem;
+      }
+
+      .notice-box {
+        margin-top: 12px;
+        padding: 10px 14px;
+        border-radius: var(--radius-sm);
+        background: var(--amber-soft);
+        color: var(--amber);
+        font-size: 0.85rem;
+        font-weight: 500;
+      }
+
+      .controls-actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        margin-top: 16px;
+        padding-top: 14px;
+        border-top: 1px solid var(--border);
+      }
+
+      .card-stage {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 24px;
+      }
+
+      .card-stage.copies-4.format-badge {
+        display: grid;
+        grid-template-columns: repeat(2, 3.5in);
+        justify-content: center;
+        gap: 0.35in;
+      }
+
+      .card-stage.copies-4.format-wallet {
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 0.25in;
+      }
+
+      .id-card {
+        border-radius: 14px;
+        overflow: hidden;
+        border: 1px dashed #94a3b8;
+        box-shadow: var(--shadow-md);
+        break-inside: avoid;
+      }
+
+      .id-card.theme-light {
+        background: #ffffff;
+        color: #0f172a;
+      }
+
+      .id-card.theme-navy {
+        background: #0b1224;
+        color: #f8fafc;
+      }
+
+      /* 3.5" x 5" Portrait Event Badge */
+      .id-badge {
+        width: 3.5in;
+        height: 5in;
+        padding: 0.22in;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .badge-header {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        margin-bottom: 10px;
+      }
+
+      .badge-avatar,
+      .wallet-avatar {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        background: #0f62fe;
+        color: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-mono);
+        font-weight: 700;
+        font-size: 0.95rem;
+        overflow: hidden;
+        flex-shrink: 0;
+      }
+
+      .badge-avatar img,
+      .wallet-avatar img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .badge-kicker {
+        font-family: var(--font-mono);
+        font-size: 7.5pt;
+        font-weight: 700;
+        letter-spacing: 0.09em;
+        color: #0f62fe;
+        margin-bottom: 2px;
+      }
+
+      .theme-navy .badge-kicker {
+        color: #60a5fa;
+      }
+
+      .badge-identity h2,
+      .wallet-head h2 {
+        margin: 0;
+        font-size: 12.2pt;
+        line-height: 1.15;
+        font-weight: 800;
+      }
+
+      .badge-role {
+        margin: 2px 0 0;
+        font-size: 8.5pt;
+        font-weight: 600;
+        opacity: 0.8;
+      }
+
+      .badge-pitch {
+        margin: 0;
+        padding: 8px 10px 8px 22px;
+        border-radius: 8px;
+        background: #f1f5f9;
+        font-size: 7.7pt;
+        line-height: 1.38;
+      }
+
+      .theme-navy .badge-pitch {
+        background: #172542;
+        color: #e2e8f0;
+      }
+
+      .badge-pitch li + li {
+        margin-top: 3px;
+      }
+
+      .badge-qr-zone {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        margin: 6px 0;
+      }
+
+      .qr-frame {
+        background: #ffffff;
+        border-radius: 10px;
+        padding: 6px;
+        border: 1.5px solid #cbd5e1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .qr-frame-huge {
+        width: 2.15in;
+        height: 2.15in;
+      }
+
+      .qr-frame svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+
+      .qr-caption {
+        margin-top: 6px;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .qr-caption strong {
+        font-family: var(--font-mono);
+        font-size: 7.5pt;
+        letter-spacing: 0.05em;
+      }
+
+      .qr-url-preview {
+        font-family: var(--font-mono);
+        font-size: 6.5pt;
+        opacity: 0.72;
+        word-break: break-all;
+        max-width: 2.95in;
+      }
+
+      .badge-footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 4px 8px;
+        padding-top: 7px;
+        border-top: 1px solid #cbd5e1;
+        font-size: 7pt;
+        font-weight: 600;
+      }
+
+      .theme-navy .badge-footer {
+        border-top-color: #293856;
+      }
+
+      /* 3.5" x 2" Standard Wallet Card Pair */
+      .wallet-pair {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25in;
+        justify-content: center;
+      }
+
+      .wallet-card {
+        width: 3.5in;
+        height: 2in;
+        padding: 0.18in;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .wallet-head {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .wallet-head h2 {
+        font-size: 10.5pt;
+      }
+
+      .wallet-pitch {
+        margin: 0;
+        font-size: 7.6pt;
+        line-height: 1.35;
+        opacity: 0.9;
+      }
+
+      .wallet-contact {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        font-size: 7pt;
+        font-weight: 600;
+        padding-top: 6px;
+        border-top: 1px solid #cbd5e1;
+      }
+
+      .theme-navy .wallet-contact {
+        border-top-color: #293856;
+      }
+
+      .wallet-qr-box {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .qr-frame-wallet {
+        width: 1.52in;
+        height: 1.52in;
+        flex-shrink: 0;
+      }
+
+      .wallet-back-copy h3 {
+        margin: 2px 0 4px;
+        font-size: 10pt;
+        line-height: 1.2;
+      }
+
+      .wallet-back-copy p {
+        margin: 0 0 6px;
+        font-size: 7.4pt;
+        opacity: 0.85;
+      }
+
+      @media (max-width: 960px) {
+        .controls-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .controls-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media print {
+        @page {
+          size: A4 portrait;
+          margin: 8mm;
+        }
+
+        body {
+          background: #ffffff !important;
+        }
+
+        .no-print {
+          display: none !important;
+        }
+
+        .card-studio,
+        .container {
+          padding: 0 !important;
+          margin: 0 !important;
+          max-width: none !important;
+        }
+
+        .id-card {
+          box-shadow: none !important;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header no-print">
+      <div class="container nav-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">
+            <img src="assets/avatar.jpg" alt="Folarin Favour Olaoluwapo" />
+          </span>
+          <span>Folarin Favour</span>
+        </a>
+        <div class="nav-actions">
+          <a class="btn btn-sm" href="index.html">← Portfolio</a>
+          <a class="btn btn-sm" href="resume.html">Resume</a>
+          <button type="button" class="btn btn-sm btn-primary" onclick="window.print()">
+            Print / Save Card PDF
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="card-studio">
+      <div class="container">
+        <section class="controls-panel no-print" aria-label="Networking Card Options">
+          <div style="margin-bottom: 14px">
+            <div class="section-kicker">Event Networking Pass</div>
+            <h1 style="margin: 0; font-size: 1.4rem">
+              Digital &amp; Printable ID Card with Scannable QR Code
+            </h1>
+            <p class="muted" style="margin: 4px 0 0; font-size: 0.9rem">
+              Instant access to portfolio case studies, AWS cost-optimization impact, and resume.
+            </p>
+          </div>
+
+          <div class="controls-grid">
+            <div class="field">
+              <label for="portfolioUrlInput">Portfolio URL</label>
+              <input
+                type="url"
+                id="portfolioUrlInput"
+                placeholder="https://folarin-portfolio.vercel.app/"
+              />
+            </div>
+
+            <div class="field">
+              <label for="qrTargetSelect">QR Destination</label>
+              <select id="qrTargetSelect">
+                <option value="portfolio">Portfolio Home</option>
+                <option value="resume">Direct Resume</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="cardFormatSelect">Card Format</label>
+              <select id="cardFormatSelect">
+                <option value="badge">Event ID Badge (3.5" × 5")</option>
+                <option value="wallet">Pocket Card Front+Back (3.5" × 2")</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="cardThemeSelect">Card Style</label>
+              <select id="cardThemeSelect">
+                <option value="light">Crisp White</option>
+                <option value="navy">Midnight Navy</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="copiesSelect">Print Layout</label>
+              <select id="copiesSelect">
+                <option value="1">1 Copy</option>
+                <option value="4">4 Copies per Sheet</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="controls-actions">
+            <span class="subtle">
+              High-contrast vector QR automatically reflects the deployed URL.
+            </span>
+            <div class="cta-actions">
+              <button type="button" class="btn btn-sm" id="downloadQrBtn">
+                Download QR (.svg)
+              </button>
+              <button type="button" class="btn btn-sm btn-primary" onclick="window.print()">
+                Print / Save Card PDF
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section id="cardStage" class="card-stage" aria-label="Networking Card Preview"></section>
+      </div>
+    </main>
+
+    <script src="assets/js/qrcode.js"></script>
+    <script src="assets/js/profile-data.js"></script>
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/card.js"></script>
+  </body>
+</html>

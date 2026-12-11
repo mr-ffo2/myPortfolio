@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume | Folarin Favour Olaoluwapo — Cloud Engineer</title>
+    <meta
+      name="description"
+      content="Resume for Folarin Favour Olaoluwapo, Cloud Engineer specializing in AWS, FinOps (60% cost reduction), Terraform, Pulumi, Kubernetes, CI/CD, and Cloud Security."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <style>
+      .resume-shell {
+        padding: 28px 0 56px;
+      }
+
+      .resume-toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 20px;
+        padding: 14px 18px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+      }
+
+      .resume-paper {
+        background: #ffffff;
+        color: #111827;
+        max-width: 850px;
+        margin: 0 auto;
+        padding: 40px 46px;
+        border: 1px solid #e5e7eb;
+        border-radius: 10px;
+        box-shadow: var(--shadow-md);
+        font-family: "Inter", Arial, Helvetica, sans-serif;
+        font-size: 10.2pt;
+        line-height: 1.44;
+      }
+
+      .ats-header {
+        border-bottom: 2px solid #0f172a;
+        padding-bottom: 11px;
+        margin-bottom: 14px;
+      }
+
+      .ats-header h1 {
+        margin: 0 0 4px;
+        font-size: 19pt;
+        line-height: 1.15;
+        color: #0f172a;
+      }
+
+      .ats-role {
+        font-weight: 600;
+        font-size: 10.5pt;
+        color: #1e3a8a;
+        margin-bottom: 5px;
+      }
+
+      .ats-contact,
+      .ats-links {
+        font-size: 9.2pt;
+        color: #374151;
+      }
+
+      .ats-links {
+        margin-top: 3px;
+        word-break: break-word;
+      }
+
+      .ats-contact a,
+      .ats-links a,
+      .ats-proj-link a {
+        color: #1d4ed8;
+      }
+
+      .ats-section {
+        margin-top: 14px;
+      }
+
+      .ats-section h2 {
+        margin: 0 0 7px;
+        font-size: 10.5pt;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        color: #0f172a;
+        border-bottom: 1px solid #cbd5e1;
+        padding-bottom: 3px;
+        break-after: avoid;
+      }
+
+      .ats-section p {
+        margin: 0;
+      }
+
+      .ats-skills-list,
+      .ats-bullets {
+        margin: 0;
+        padding-left: 18px;
+      }
+
+      .ats-skills-list li,
+      .ats-bullets li {
+        margin-bottom: 3.5px;
+      }
+
+      .ats-entry {
+        margin-bottom: 11px;
+        break-inside: avoid;
+      }
+
+      .ats-entry-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-bottom: 3px;
+        break-after: avoid;
+      }
+
+      .ats-entry-meta {
+        font-size: 9pt;
+        color: #4b5563;
+        font-weight: 500;
+      }
+
+      .ats-url {
+        font-size: 8.8pt;
+        color: #4b5563;
+        font-weight: 400;
+      }
+
+      .ats-proj-desc {
+        margin: 0 0 2px;
+      }
+
+      .ats-proj-link {
+        font-size: 8.5pt;
+        word-break: break-all;
+      }
+
+      @media (max-width: 720px) {
+        .resume-paper {
+          padding: 24px 18px;
+        }
+      }
+
+      @media print {
+        @page {
+          size: A4 portrait;
+          margin: 11mm 13mm;
+        }
+
+        body {
+          background: #ffffff !important;
+        }
+
+        .no-print {
+          display: none !important;
+        }
+
+        .resume-shell {
+          padding: 0 !important;
+        }
+
+        .container {
+          max-width: none !important;
+          padding: 0 !important;
+        }
+
+        .resume-paper {
+          max-width: none !important;
+          border: none !important;
+          box-shadow: none !important;
+          border-radius: 0 !important;
+          padding: 0 !important;
+          font-size: 9.8pt;
+          line-height: 1.38;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header no-print">
+      <div class="container nav-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">
+            <img src="assets/avatar.jpg" alt="Folarin Favour Olaoluwapo" />
+          </span>
+          <span>Folarin Favour</span>
+        </a>
+        <div class="nav-actions">
+          <a class="btn btn-sm" href="index.html">← Portfolio</a>
+          <a class="btn btn-sm" href="card.html">Networking Card</a>
+          <button type="button" class="btn btn-sm btn-primary" id="printResumeBtn">
+            Download PDF
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="resume-shell">
+      <div class="container">
+        <div class="resume-toolbar no-print">
+          <div>
+            <strong>Folarin Favour Olaoluwapo — Curriculum Vitae</strong>
+            <div class="subtle">
+              Cloud Engineer · AWS · DevOps · FinOps · Nigeria (Open to Remote)
+            </div>
+          </div>
+          <div class="cta-actions">
+            <button type="button" class="btn btn-sm" id="downloadTxtBtn">
+              Download Plain Text (.txt)
+            </button>
+            <button
+              type="button"
+              class="btn btn-sm btn-primary"
+              onclick="window.print()"
+            >
+              Print / Save PDF
+            </button>
+          </div>
+        </div>
+
+        <article class="resume-paper" id="resumePaper" aria-label="Resume Document"></article>
+      </div>
+    </main>
+
+    <script src="assets/js/profile-data.js"></script>
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/resume.js"></script>
+  </body>
+</html>

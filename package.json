@@ -1,0 +1,12 @@
+{
+  "name": "folarin-cloud-portfolio",
+  "version": "1.0.0",
+  "description": "Cloud Engineer portfolio, ATS-optimized resume, and printable event QR ID card for Folarin Favour Olaoluwapo",
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "test": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "qrcode-generator": "^2.0.4"
+  }
+}
